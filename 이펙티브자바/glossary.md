@@ -7,3 +7,4 @@
 | 인스턴스 통제 클래스(instance-controlled class) | 언제 어떤 인스턴스를 살아 있게 할지 클래스가 직접 통제하는 클래스 |
 | 동반 클래스(companion class) | 인터페이스용 정적 메서드를 모아 두는 인스턴스화 불가 클래스. 예: `Collection` → `Collections` |
 | 서비스 제공자 프레임워크(service provider framework) | 구현체를 클라이언트에 연결하는 일을 프레임워크가 맡아, 클라이언트가 구현체를 몰라도 되게 하는 구조. 예: JDBC |
+공변환 타이핑
